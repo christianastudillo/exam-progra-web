@@ -1,1 +1,6 @@
-/* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+@plugin "daisyui";
+
+body {
+  @apply bg-slate-50 text-slate-800 min-h-screen font-sans;
+}
